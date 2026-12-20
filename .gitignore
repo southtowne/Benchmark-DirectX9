@@ -1,6 +1,7 @@
 # Build output
 /andrew_d3d9HumanBench/x64
 /x64
+/.tools
 
 # Visual Studio
 .vs/
