@@ -53,6 +53,9 @@
     <ClCompile Include="andrew_d3d9HumanBench.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="resource.h" />
+  </ItemGroup>
+  <ItemGroup>
     <ResourceCompile Include="andrew_d3d9HumanBench.rc" />
   </ItemGroup>
   <ItemGroup>
